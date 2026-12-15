@@ -175,6 +175,16 @@ function tickClock() { $('#clock').textContent = time.format(new Date()); }
 tickClock();
 setInterval(tickClock, 1000);
 
+/* Agrandir un document */
+const zoom = $('#zoom');
+$$('[data-zoom]').forEach(b => b.addEventListener('click', () => {
+  const img = b.querySelector('img');
+  zoom.querySelector('img').src = img.src;
+  zoom.querySelector('img').alt = img.alt;
+  zoom.showModal();
+}));
+zoom.addEventListener('click', e => { if (e.target.tagName !== 'IMG') zoom.close(); });
+
 /* Contact */
 $('#copy').addEventListener('click', async () => {
   const note = $('#copied');

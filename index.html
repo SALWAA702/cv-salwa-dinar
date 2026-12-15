@@ -99,9 +99,11 @@ try { document.documentElement.dataset.theme = localStorage.theme || 'dark'; } c
       <h3 data-en="Faster format changeovers">Changer de format plus vite</h3>
       <p data-en="SMED applied to the 1L Combi packaging line, following the DMAIC approach. Downtime analysed in Minitab, 5S audit, KPI in Power BI and new work standards.">Méthode SMED sur la ligne de conditionnement 1L Combi, selon la démarche DMAIC. Analyse des arrêts sous Minitab, audit 5S, KPI sous Power BI et nouveaux standards de travail.</p>
       <ul class="tags"><li>SMED</li><li>DMAIC</li><li>5S</li><li>Minitab</li><li>Power BI</li></ul>
+      <div class="bars"><p data-en="Before">Avant</p><i class="b1"></i><p data-en="After">Après</p><i class="b2"></i><strong data-en="30% less changeover time">30 % de temps de changement en moins</strong></div>
     </div>
-    <div class="window"><div class="dots"><i></i><i></i><i></i><span data-en="Changeover time, to scale">Temps de changement, à l’échelle</span></div>
-      <div class="screen bars"><p data-en="Before">Avant</p><i class="b1"></i><p data-en="After">Après</p><i class="b2"></i><strong data-en="30% less time">30 % de temps en moins</strong></div>
+    <div class="docs">
+      <button class="window" type="button" data-zoom aria-label="Agrandir la présentation de soutenance"><span class="dots"><i></i><i></i><i></i><span data-en="Defence, 27 October 2026">Soutenance du 27 octobre 2026</span></span><img src="assets/soutenance-lesieur.webp" width="723" height="402" loading="lazy" alt="Première page de la soutenance : réduction des temps de changement de format de la ligne de conditionnement 1L Combi"></button>
+      <button class="report" type="button" data-zoom aria-label="Agrandir la couverture du rapport de stage"><img src="assets/rapport-lesieur.webp" width="492" height="696" loading="lazy" alt="Couverture du rapport de stage d’application chez Lesieur Cristal, 2025-2026"></button>
     </div>
   </article>
 
@@ -189,6 +191,7 @@ try { document.documentElement.dataset.theme = localStorage.theme || 'dark'; } c
 </section>
 </main>
 
+<dialog class="zoom" id="zoom"><button type="button" aria-label="Fermer">×</button><img alt=""></dialog>
 <footer class="wrap"><b>Salwa Dinar</b><a href="mailto:dinarsalwa.20@gmail.com">dinarsalwa.20@gmail.com</a><span>2026</span></footer>
 <a class="top" id="top" href="#accueil" aria-label="Retour en haut"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
 <script src="script.js"></script>

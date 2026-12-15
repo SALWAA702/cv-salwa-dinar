@@ -153,13 +153,30 @@ section { padding-block: clamp(4.5rem, 9vw, 8rem); }
 .s-col rect { fill: #c9c8c2; }
 .s-col .top { fill: #0b0b0b; }
 .s-curve { stroke: #3d7bff; stroke-width: 5; }
-.bars p { font-weight: 700; }
-.bars i { display: block; height: clamp(2.6rem, 5vw, 4.2rem); margin: .3rem 0 1rem; border-radius: .4rem; transform-origin: left; }
-.b1 { background: #c9c8c2; }
-.b2 { width: 70%; background: #3d7bff; }
-.bars strong { font-size: 1.4rem; font-stretch: 80%; }
+.bars { display: grid; grid-template-columns: auto 1fr; gap: .4rem 1rem; align-items: center; margin-top: 1.6rem; }
+.bars p { font-weight: 600; }
+.bars i { display: block; height: 1.5rem; border-radius: .3rem; transform-origin: left; }
+.b1 { background: var(--bar); }
+.b2 { width: 70%; background: var(--accent); }
+.bars strong { grid-column: 2; color: var(--accent); }
 .js .b2 { transform: scaleX(1.4286); }
 .js .in .b2 { transform: none; transition: transform 1.2s .4s cubic-bezier(.6, 0, .2, 1); }
+
+/* Documents de stage */
+.docs { position: relative; padding: 0 0 4.5rem; }
+.docs button { display: block; padding: 0; cursor: zoom-in; transition: transform .4s var(--ease); }
+.docs img { display: block; width: 100%; height: auto; }
+.docs .window { width: 100%; text-align: left; }
+.docs .window img { width: calc(100% - 1.4rem); margin: 0 .7rem .7rem; border-radius: .6rem; }
+.docs .report { position: absolute; right: 5%; bottom: .3rem; width: 23%; border-radius: .4rem; overflow: hidden; box-shadow: 0 1rem 2.5rem #0009; transform: rotate(4deg); }
+@media (hover: hover) {
+  .docs .window:hover { transform: scale(1.02); }
+  .docs .report:hover { transform: rotate(0) scale(1.08); }
+}
+.zoom { margin: auto; padding: 0; border: 0; border-radius: .8rem; background: #fff; max-width: 94vw; max-height: 92vh; overflow: visible; }
+.zoom::backdrop { background: #000c; }
+.zoom img { display: block; max-width: 94vw; max-height: 88vh; width: auto; height: auto; border-radius: .8rem; }
+.zoom button { position: absolute; top: -1rem; right: -.6rem; width: 2.6rem; height: 2.6rem; border-radius: 50%; background: var(--accent); color: var(--accent-ink); font-size: 1.6rem; line-height: 1; }
 
 /* Apports */
 .offer ul { margin-top: 2.5rem; }
@@ -244,7 +261,8 @@ footer b { font-size: 1.6rem; font-weight: 900; font-stretch: 62%; text-transfor
   .card { min-height: 0; gap: 1.2rem; }
   .card .screen { padding: .8rem; }
   .card .screen svg { max-height: 8.5rem; }
-  .bars i { height: 1.8rem; margin-bottom: .4rem; }
+  .bars i { height: 1.1rem; }
+  .docs { padding-bottom: 3rem; }
   .method li { grid-template-columns: 1fr; gap: 1rem; align-content: center; }
   .timeline li { grid-template-columns: 1fr; gap: .1rem; }
 }
