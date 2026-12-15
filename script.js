@@ -27,8 +27,8 @@ else {
 let lang = 'fr';
 const french = new Map($$('[data-en]').map(el => [el, el.textContent]));
 const text = {
-  fr: { copied: 'Adresse copiée', copy: 'Cliquer pour copier', noCopy: 'Copie impossible, sélectionnez l’adresse', fields: 'Remplissez le nom, un e-mail valide et le message.', sending: 'Envoi en cours…', sent: 'Message envoyé. Vous allez recevoir une confirmation par e-mail.', fail: 'L’envoi n’a pas fonctionné. Écrivez directement à dinarsalwa.20@gmail.com.', close: 'Fermer' },
-  en: { copied: 'Address copied', copy: 'Click to copy', noCopy: 'Could not copy, please select the address', fields: 'Fill in your name, a valid email and your message.', sending: 'Sending…', sent: 'Message sent. You will receive a confirmation by email.', fail: 'The message could not be sent. Please write to dinarsalwa.20@gmail.com.', close: 'Close' },
+  fr: { copied: 'Adresse copiée', copy: 'Cliquer pour copier', noCopy: 'Copie impossible, sélectionnez l’adresse', fields: 'Remplissez le nom, un e-mail valide et le message.', sending: 'Envoi en cours…', sent: 'Message envoyé. Vous allez recevoir une confirmation par e-mail.', fail: 'L’envoi n’a pas fonctionné. Écrivez directement à dinarsalwa.20@gmail.com.', close: 'Fermer', hints: ['Votre nom', 'nom@exemple.com', 'Votre offre ou votre question'] },
+  en: { copied: 'Address copied', copy: 'Click to copy', noCopy: 'Could not copy, please select the address', fields: 'Fill in your name, a valid email and your message.', sending: 'Sending…', sent: 'Message sent. You will receive a confirmation by email.', fail: 'The message could not be sent. Please write to dinarsalwa.20@gmail.com.', close: 'Close', hints: ['Your name', 'name@example.com', 'Your offer or question'] },
 };
 
 function splitTitles() {
@@ -64,6 +64,7 @@ $('#lang').addEventListener('click', e => {
   e.currentTarget.textContent = lang === 'fr' ? 'EN' : 'FR';
   e.currentTarget.setAttribute('aria-label', lang === 'fr' ? 'Switch to English' : 'Passer en français');
   $('#status').textContent = '';
+  $$('[placeholder]').forEach((el, i) => { el.placeholder = text[lang].hints[i]; });
   splitTitles();
   update();
 });
@@ -120,6 +121,7 @@ function countUp(el) {
 const cards = $$('.card');
 const steps = $$('#steps li');
 const ticks = $$('#ticks i');
+const rule = $('#rule');
 const links = [...menu.querySelectorAll('a')];
 const sections = links.map(a => $(a.hash)).sort((a, b) => a.offsetTop - b.offsetTop);
 
@@ -146,9 +148,11 @@ function update() {
   });
 
   const m = $('#methode').getBoundingClientRect();
-  const current = Math.min(4, Math.floor(clamp(-m.top / (m.height - vh)) * 5));
+  const along = clamp(-m.top / (m.height - vh));
+  const current = Math.min(4, Math.floor(along * 5));
+  rule.style.setProperty('--p', calm ? 1 : along);
   steps.forEach((s, i) => { s.classList.toggle('on', i === current); s.classList.toggle('past', i < current); });
-  ticks.forEach((t, i) => t.classList.toggle('on', i <= current));
+  ticks.forEach((t, i) => t.classList.toggle('on', i === current));
 
   const line = $('#timeline');
   const r = line.getBoundingClientRect();
@@ -178,7 +182,7 @@ setInterval(tickClock, 1000);
 /* Agrandir un document */
 const zoom = $('#zoom');
 $$('[data-zoom]').forEach(b => b.addEventListener('click', () => {
-  const img = b.querySelector('img');
+  const img = b.querySelector('img') || document.getElementById(b.dataset.zoom);
   zoom.querySelector('img').src = img.src;
   zoom.querySelector('img').alt = img.alt;
   zoom.showModal();

@@ -22,7 +22,7 @@ try { document.documentElement.dataset.theme = localStorage.theme || 'light'; } 
 <a class="skip" href="#apropos" data-en="Skip to content">Aller au contenu</a>
 
 <header class="nav">
-  <a class="brand" href="#accueil"><b>Salwa</b> Dinar</a>
+  <a class="brand" href="#accueil"><b>Salwa</b><i>Dinar</i></a>
   <nav id="menu" aria-label="Navigation">
     <a href="#apropos" data-en="About">À propos</a>
     <a href="#competences" data-en="Skills">Compétences</a>
@@ -33,9 +33,10 @@ try { document.documentElement.dataset.theme = localStorage.theme || 'light'; } 
   <div class="tools-bar">
     <button id="lang" type="button" aria-label="Switch to English">EN</button>
     <button id="theme" type="button" aria-label="Changer de thème">
-      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.500z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
     </button>
-    <a class="cv" href="assets/CV_Salwa_Dinar.pdf" download data-en="Download CV">Télécharger le CV</a>
+    <a class="cv" href="assets/CV_Salwa_Dinar.pdf" download data-en="Download CV ↗">Télécharger le CV ↗</a>
     <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
   </div>
 </header>
@@ -58,13 +59,14 @@ try { document.documentElement.dataset.theme = localStorage.theme || 'light'; } 
 </section>
 
 <section class="stack" id="competences" aria-labelledby="t-skills">
-  <h2 class="small wrap" id="t-skills" data-en="Skills">Compétences</h2>
+  <div class="stack-head"><h2 class="eyebrow" id="t-skills" data-en="Skills">Compétences</h2><p data-en="Production, data and maintenance">Production, données et maintenance</p></div>
   <div class="marquee big"><ul><li>Lean</li><li>Power BI</li><li>Six Sigma</li><li>Python</li><li>SMED</li><li>SQL</li></ul></div>
-  <div class="marquee pills"><ul><li>DMAIC</li><li>5S</li><li>Kaizen</li><li>VSM</li><li>AMDEC</li><li>Ishikawa</li><li>Power Query</li><li>DAX</li><li>Pandas</li><li>KNIME</li><li>Minitab</li><li>RStudio</li><li>MS Project</li><li>GMAO OptiMaint</li><li>Odoo ERP</li><li>CATIA</li><li>Excel</li></ul></div>
+  <div class="marquee pills"><ul><li class="l">DMAIC</li><li class="d">Power Query</li><li class="l">5S</li><li class="c">Pandas</li><li class="l">Kaizen</li><li class="d">Minitab</li><li class="l">VSM</li><li class="c">DAX</li><li class="l">AMDEC</li><li class="d">KNIME</li><li class="l">Ishikawa</li><li class="c">RStudio</li><li class="l">MS Project</li><li class="d">Excel</li><li class="l">GMAO OptiMaint</li><li class="c">CATIA</li><li class="l">Odoo ERP</li></ul></div>
 </section>
 
 <section class="about wrap" id="apropos">
-  <h2 class="split" data-en="Between the shop floor and the dashboard">Entre l’atelier et le tableau de bord</h2>
+  <p class="eyebrow" data-en="About">À propos</p>
+  <h2 class="split big-title" data-en="Between the shop floor and the dashboard">Entre l’atelier et le tableau de bord</h2>
   <div class="bento">
     <div class="tile who">
       <h3 data-en="Who I am">Qui je suis</h3>
@@ -91,40 +93,42 @@ try { document.documentElement.dataset.theme = localStorage.theme || 'light'; } 
 </section>
 
 <section class="projects wrap" id="projets">
-  <header><h2 class="split" data-en="Internships and projects">Stages et projets</h2><p data-en="2 internships, 2 projects">2 stages, 2 projets</p></header>
+  <header><div><p class="eyebrow" data-en="Projects">Projets</p><h2 class="split" data-en="Internships and projects">Stages et projets</h2></div><p data-en="2 internships, 2 projects">2 stages, 2 projets</p></header>
 
   <article class="card">
     <div>
+      <div class="meta"><b>01</b><p class="kind" data-en="PFA internship, Lesieur Cristal, 2026">Stage PFA, Lesieur Cristal, 2026</p></div>
       <img class="logo" src="assets/logo-lesieur.webp" width="368" height="128" alt="Logo de Lesieur Cristal">
-      <p class="kind" data-en="PFA internship, Lesieur Cristal, 2026">Stage PFA, Lesieur Cristal, 2026</p>
       <h3 data-en="Faster format changeovers">Changer de format plus vite</h3>
       <p data-en="SMED applied to the 1L Combi packaging line, following the DMAIC approach. Downtime analysed in Minitab, 5S audit, KPI in Power BI and new work standards.">Méthode SMED sur la ligne de conditionnement 1L Combi, selon la démarche DMAIC. Analyse des arrêts sous Minitab, audit 5S, KPI sous Power BI et nouveaux standards de travail.</p>
       <ul class="tags"><li>SMED</li><li>DMAIC</li><li>5S</li><li>Minitab</li><li>Power BI</li></ul>
       <div class="bars"><p data-en="Before">Avant</p><i class="b1"></i><p data-en="After">Après</p><i class="b2"></i><strong data-en="30% less changeover time">30 % de temps de changement en moins</strong></div>
+      <div class="links"><button class="btn" type="button" data-zoom="soutenance-lesieur" data-en="View the defence ↗">Voir la soutenance ↗</button><button class="btn line" type="button" data-zoom="rapport-lesieur" data-en="Report">Rapport</button></div>
     </div>
     <div class="docs">
-      <button class="window" type="button" data-zoom aria-label="Agrandir la présentation de soutenance"><span class="dots"><i></i><i></i><i></i><span data-en="Defence, 27 October 2026">Soutenance du 27 octobre 2026</span></span><img src="assets/soutenance-lesieur.webp" width="723" height="402" loading="lazy" alt="Première page de la soutenance : réduction des temps de changement de format de la ligne de conditionnement 1L Combi"></button>
-      <button class="report" type="button" data-zoom aria-label="Agrandir la couverture du rapport de stage"><img src="assets/rapport-lesieur.webp" width="492" height="696" loading="lazy" alt="Couverture du rapport de stage d’application chez Lesieur Cristal, 2025-2026"></button>
+      <button class="window" type="button" data-zoom aria-label="Agrandir la présentation de soutenance"><span class="dots"><i></i><i></i><i></i><span data-en="Defence, 27 October 2026">Soutenance du 27 octobre 2026</span></span><img id="soutenance-lesieur" src="assets/soutenance-lesieur.webp" width="723" height="402" loading="lazy" alt="Première page de la soutenance : réduction des temps de changement de format de la ligne de conditionnement 1L Combi"></button>
+      <button class="report" type="button" data-zoom aria-label="Agrandir la couverture du rapport de stage"><img id="rapport-lesieur" src="assets/rapport-lesieur.webp" width="492" height="696" loading="lazy" alt="Couverture du rapport de stage d’application chez Lesieur Cristal, 2025-2026"></button>
     </div>
   </article>
 
   <article class="card">
     <div>
+      <div class="meta"><b>02</b><p class="kind" data-en="Observation internship, OCP Group, 2025">Stage d’observation, Groupe OCP, 2025</p></div>
       <img class="logo" src="assets/logo-ocp.webp" width="441" height="138" alt="Logo du Groupe OCP">
-      <p class="kind" data-en="Observation internship, OCP Group, 2025">Stage d’observation, Groupe OCP, 2025</p>
       <h3 data-en="Inside industrial maintenance">Au cœur de la maintenance</h3>
       <p data-en="In Khouribga, a field study of heat engine overhaul operations in the central maintenance department. Critical analysis of how the workshop is organised, with ideas for improvement. Introduction to SAP for tracking operations, to oil analysis and vibration monitoring data, and to ISO quality and safety standards.">À Khouribga, étude sur le terrain des opérations de révision des moteurs thermiques, au service de maintenance centralisée. Analyse critique de l’organisation de l’atelier et pistes d’amélioration. Découverte de SAP pour le suivi des opérations, des données d’analyse d’huile et de contrôle vibratoire, et des normes ISO de qualité et de sécurité.</p>
       <ul class="tags"><li data-en="Heat engines">Moteurs thermiques</li><li>Maintenance</li><li>SAP</li><li>ISO</li><li data-en="Vibration monitoring">Contrôle vibratoire</li></ul>
+      <div class="links"><button class="btn" type="button" data-zoom="ocp-soutenance" data-en="View the defence ↗">Voir la soutenance ↗</button><button class="btn line" type="button" data-zoom="ocp-rapport" data-en="Report">Rapport</button></div>
     </div>
     <div class="docs">
-      <button class="window" type="button" data-zoom aria-label="Agrandir la présentation de soutenance OCP"><span class="dots"><i></i><i></i><i></i><span data-en="Internship defence, 2024/2025">Soutenance de stage, 2024/2025</span></span><img src="assets/ocp-soutenance.webp" width="951" height="528" loading="lazy" alt="Première page de la soutenance : étude sur le terrain des opérations de révision des moteurs thermiques"></button>
-      <button class="report" type="button" data-zoom aria-label="Agrandir la couverture du rapport de stage OCP"><img src="assets/ocp-rapport.webp" width="543" height="771" loading="lazy" alt="Couverture du rapport de stage d’observation au Groupe OCP, 2024-2025"></button>
+      <button class="window" type="button" data-zoom aria-label="Agrandir la présentation de soutenance OCP"><span class="dots"><i></i><i></i><i></i><span data-en="Internship defence, 2024/2025">Soutenance de stage, 2024/2025</span></span><img id="ocp-soutenance" src="assets/ocp-soutenance.webp" width="951" height="528" loading="lazy" alt="Première page de la soutenance : étude sur le terrain des opérations de révision des moteurs thermiques"></button>
+      <button class="report" type="button" data-zoom aria-label="Agrandir la couverture du rapport de stage OCP"><img id="ocp-rapport" src="assets/ocp-rapport.webp" width="543" height="771" loading="lazy" alt="Couverture du rapport de stage d’observation au Groupe OCP, 2024-2025"></button>
     </div>
   </article>
 
   <article class="card">
     <div>
-      <p class="kind" data-en="Academic project">Projet académique</p>
+      <div class="meta"><b>03</b><div class="meta"><b>04</b><p class="kind" data-en="Academic project">Projet académique</p></div></div>
       <h3 data-en="A maintenance app built with Glide">Une GMAO créée avec Glide</h3>
       <p data-en="An app to track equipment and maintenance work, organised in 3 interfaces, for both preventive and corrective operations.">Une application pour suivre les équipements et les interventions, organisée en 3 interfaces, pour le préventif comme pour le correctif.</p>
       <ul class="tags"><li>Glide</li><li data-en="CMMS">GMAO</li><li data-en="Data structuring">Structuration de données</li></ul>
@@ -148,29 +152,30 @@ try { document.documentElement.dataset.theme = localStorage.theme || 'light'; } 
 </section>
 
 <section class="offer wrap">
-  <h2 class="split" data-en="What I can bring to your team">Ce que j’apporte à votre équipe</h2>
+  <header><div><p class="eyebrow" data-en="What I bring">Mes atouts</p><h2 class="split" data-en="What I can bring to your team">Ce que j’apporte à votre équipe</h2></div><a class="btn" href="#contact" data-en="Contact me ↗">Me contacter ↗</a></header>
   <ul>
-    <li><h3 data-en="Production and Lean">Production et Lean</h3><p data-en="SMED, 5S, VSM, AMDEC and root cause analysis to cut downtime and standardise work.">SMED, 5S, VSM, AMDEC et recherche de causes racines, pour réduire les arrêts et standardiser le travail.</p></li>
-    <li><h3 data-en="Data and Business Intelligence">Data et Business Intelligence</h3><p data-en="Power BI, SQL, Python and Minitab to turn workshop data into useful indicators.">Power BI, SQL, Python et Minitab, pour transformer les données de l’atelier en indicateurs utiles.</p></li>
-    <li><h3 data-en="Maintenance and digitalisation">Maintenance et digitalisation</h3><p data-en="CMMS, Odoo and no-code apps to track equipment and work orders.">GMAO, Odoo et applications no-code, pour suivre les équipements et les interventions.</p></li>
+    <li><b>01</b><h3 data-en="Production and Lean">Production et Lean</h3><p data-en="SMED, 5S, VSM, AMDEC and root cause analysis to cut downtime and standardise work.">SMED, 5S, VSM, AMDEC et recherche de causes racines, pour réduire les arrêts et standardiser le travail.</p></li>
+    <li><b>02</b><h3 data-en="Data and Business Intelligence">Data et Business Intelligence</h3><p data-en="Power BI, SQL, Python and Minitab to turn workshop data into useful indicators.">Power BI, SQL, Python et Minitab, pour transformer les données de l’atelier en indicateurs utiles.</p></li>
+    <li><b>03</b><h3 data-en="Maintenance and digitalisation">Maintenance et digitalisation</h3><p data-en="CMMS, Odoo and no-code apps to track equipment and work orders.">GMAO, Odoo et applications no-code, pour suivre les équipements et les interventions.</p></li>
   </ul>
 </section>
 
 <section class="method" id="methode">
   <div class="pin wrap">
-    <h2 data-en="DMAIC, step by step">La démarche DMAIC, pas à pas</h2>
+    <header><div><p class="eyebrow" data-en="Method">Méthode</p><h2 data-en="DMAIC, step by step">La démarche DMAIC, pas à pas</h2></div><div class="ticks" id="ticks" aria-hidden="true"><i>01</i><i>02</i><i>03</i><i>04</i><i>05</i></div></header>
+    <div class="rule" id="rule" aria-hidden="true"></div>
     <ol id="steps">
-      <li class="on"><b>1</b><div><h3 data-en="Define">Définir</h3><p data-en="State the problem, the scope and the goal, with a SIPOC.">Poser le problème, le périmètre et l’objectif, avec un SIPOC.</p></div></li>
-      <li><b>2</b><div><h3 data-en="Measure">Mesurer</h3><p data-en="Collect data on the shop floor and set the starting point.">Relever les données sur le terrain et fixer le point de départ.</p></div></li>
-      <li><b>3</b><div><h3 data-en="Analyse">Analyser</h3><p data-en="Find the root causes with Pareto, Ishikawa and the 5 Whys.">Trouver les causes racines avec Pareto, Ishikawa et les 5 pourquoi.</p></div></li>
-      <li><b>4</b><div><h3 data-en="Improve">Améliorer</h3><p data-en="Test and roll out solutions with the team: SMED, 5S, Kaizen.">Tester et déployer les solutions avec l’équipe : SMED, 5S, Kaizen.</p></div></li>
-      <li><b>5</b><div><h3 data-en="Control">Contrôler</h3><p data-en="Keep the gains with standards and a KPI dashboard.">Garder les gains grâce aux standards et au suivi des KPI.</p></div></li>
+      <li class="on"><b>01</b><div><h3 data-en="Define">Définir</h3><p data-en="State the problem, the scope and the goal, with a SIPOC.">Poser le problème, le périmètre et l’objectif, avec un SIPOC.</p></div></li>
+      <li><b>02</b><div><h3 data-en="Measure">Mesurer</h3><p data-en="Collect data on the shop floor and set the starting point.">Relever les données sur le terrain et fixer le point de départ.</p></div></li>
+      <li><b>03</b><div><h3 data-en="Analyse">Analyser</h3><p data-en="Find the root causes with Pareto, Ishikawa and the 5 Whys.">Trouver les causes racines avec Pareto, Ishikawa et les 5 pourquoi.</p></div></li>
+      <li><b>04</b><div><h3 data-en="Improve">Améliorer</h3><p data-en="Test and roll out solutions with the team: SMED, 5S, Kaizen.">Tester et déployer les solutions avec l’équipe : SMED, 5S, Kaizen.</p></div></li>
+      <li><b>05</b><div><h3 data-en="Control">Contrôler</h3><p data-en="Keep the gains with standards and a KPI dashboard.">Garder les gains grâce aux standards et au suivi des KPI.</p></div></li>
     </ol>
-    <div class="ticks" id="ticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
   </div>
 </section>
 
 <section class="path wrap" id="parcours">
+  <p class="eyebrow" data-en="Experience">Parcours</p>
   <h2 class="split" data-en="Experience and education">Expérience et formation</h2>
   <ol class="timeline" id="timeline">
     <li><span data-en="Jul–Aug 2026">Juil.–août 2026</span><div><h3 data-en="PFA internship, Lesieur Cristal">Stage PFA, Lesieur Cristal</h3><p data-en="Production and continuous improvement, Aïn Harrouda site. Changeover time cut by 30%.">Production et amélioration continue, site d’Aïn Harrouda. Temps de changement réduit de 30 %.</p></div></li>
@@ -188,18 +193,19 @@ try { document.documentElement.dataset.theme = localStorage.theme || 'light'; } 
 
 <section class="contact wrap" id="contact">
   <div>
-    <h2 class="split" data-en="Let’s talk.">Parlons-en.</h2>
+    <p class="eyebrow">Contact</p>
+    <h2 class="split huge" data-en="Let’s talk.">Parlons-en.</h2>
     <p data-en="I am looking for a 4-month final-year internship, from February to May 2027.">Je cherche un PFE de 4 mois, de février à mai 2027.</p>
     <dl><div><dt data-en="Location">Lieu</dt><dd data-en="Casablanca, Morocco">Casablanca, Maroc</dd></div><div><dt data-en="Status">Statut</dt><dd class="live" data-en="Looking for an internship">En recherche de PFE</dd></div></dl>
   </div>
   <div>
     <button class="mail" id="copy" type="button"><span>dinarsalwa.20@gmail.com</span><small id="copied" role="status" data-en="Click to copy">Cliquer pour copier</small></button>
     <form id="form" novalidate>
-      <label><span data-en="Name">Nom</span><input name="name" autocomplete="name" maxlength="80" required></label>
-      <label><span>E-mail</span><input name="email" type="email" autocomplete="email" maxlength="120" required></label>
-      <label><span>Message</span><textarea name="message" rows="4" maxlength="4000" required></textarea></label>
+      <label><span data-en="01 // Name">01 // Nom</span><input name="name" placeholder="Votre nom" autocomplete="name" maxlength="80" required></label>
+      <label><span>02 // E-mail</span><input name="email" placeholder="nom@exemple.com" type="email" autocomplete="email" maxlength="120" required></label>
+      <label><span>03 // Message</span><textarea name="message" placeholder="Votre offre ou votre question" rows="4" maxlength="4000" required></textarea></label>
       <label class="trap" aria-hidden="true">Site<input name="website" tabindex="-1" autocomplete="off"></label>
-      <button class="btn" type="submit" data-en="Send message">Envoyer le message</button>
+      <div class="send"><button class="btn" type="submit" data-en="Send message">Envoyer le message</button><small data-en="Confirmation by email">Confirmation par e-mail</small></div>
       <p id="status" role="status"></p>
     </form>
   </div>
@@ -207,7 +213,7 @@ try { document.documentElement.dataset.theme = localStorage.theme || 'light'; } 
 </main>
 
 <dialog class="zoom" id="zoom"><button type="button" aria-label="Fermer">×</button><img alt=""></dialog>
-<footer class="wrap"><b>Salwa Dinar</b><a href="mailto:dinarsalwa.20@gmail.com">dinarsalwa.20@gmail.com</a><span>2026</span></footer>
+<footer><div class="wrap"><p class="brand"><b>Salwa</b><i>Dinar</i></p><p class="foot"><a href="assets/CV_Salwa_Dinar.pdf" download data-en="Download CV">Télécharger le CV</a><a href="mailto:dinarsalwa.20@gmail.com">dinarsalwa.20@gmail.com</a><span>© 2026</span></p></div></footer>
 <a class="top" id="top" href="#accueil" aria-label="Retour en haut"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
 <script src="script.js"></script>
 </body>
