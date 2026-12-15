@@ -170,11 +170,11 @@ section { padding-block: clamp(4.5rem, 9vw, 8rem); }
 .docs .window { width: 100%; text-align: left; }
 .docs .window img { width: calc(100% - 1.4rem); margin: 0 .7rem .7rem; border-radius: .6rem; }
 .docs .report { position: absolute; right: 5%; bottom: .3rem; width: 23%; border-radius: .4rem; overflow: hidden; box-shadow: 0 1rem 2.5rem #0009; transform: rotate(4deg); }
-.site .window img { aspect-ratio: 3 / 2; object-fit: cover; object-position: 50% 58%; }
-.docs .slide { position: absolute; left: 5%; bottom: .6rem; width: 37%; border-radius: .4rem; overflow: hidden; box-shadow: 0 1rem 2.5rem #0009; transform: rotate(-3deg); }
+.docs .photo { position: absolute; left: 5%; bottom: .3rem; width: 23%; aspect-ratio: 4 / 5; border-radius: .4rem; overflow: hidden; box-shadow: 0 1rem 2.5rem #0009; transform: rotate(-4deg); }
+.docs .photo img { position: absolute; width: 190%; left: -43%; top: -66%; }
 @media (hover: hover) {
   .docs .window:hover { transform: scale(1.02); }
-  .docs .slide:hover { transform: rotate(0) scale(1.08); }
+  .docs .photo:hover { transform: rotate(0) scale(1.08); }
   .docs .report:hover { transform: rotate(0) scale(1.08); }
 }
 .zoom { margin: auto; padding: 0; border: 0; border-radius: .8rem; background: #fff; max-width: 94vw; max-height: 92vh; overflow: visible; }
