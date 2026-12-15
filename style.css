@@ -8,8 +8,8 @@
   color-scheme: dark;
 }
 [data-theme=light] {
-  --bg: #f6f5f0; --surface: #ffffff; --raised: #e6e5df; --ink: #111111; --soft: #55544f; --line: #11111126;
-  --accent: #1d4ded; --accent-ink: #ffffff; --bar: #b9b8b1;
+  --bg: #f7f5f0; --surface: #ffffff; --raised: #e6e5df; --ink: #111111; --soft: #55544f; --line: #11111126;
+  --accent: #1d4ed8; --accent-ink: #ffffff; --bar: #b9b8b1;
   color-scheme: light;
 }
 
@@ -34,10 +34,10 @@ section { padding-block: clamp(4.5rem, 9vw, 8rem); }
 
 /* Chargement */
 .loader { display: none; }
-.js .loader { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; background: #0b0b0b; color: #f4f1ea; transition: transform .8s cubic-bezier(.7, 0, .2, 1); }
+.js .loader { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; background: var(--bg); color: var(--ink); transition: transform .8s cubic-bezier(.7, 0, .2, 1); }
 .js .loader.done { transform: translateY(-100%); visibility: hidden; transition: transform .8s cubic-bezier(.7, 0, .2, 1), visibility 0s .8s; }
 .loader p { display: grid; justify-items: center; overflow: hidden; }
-.loader b { font-size: clamp(5rem, 15vw, 10rem); font-weight: 900; font-stretch: 62%; line-height: .9; text-transform: uppercase; color: #3d7bff; animation: rise .7s var(--ease) both; }
+.loader b { font-size: clamp(5rem, 15vw, 10rem); font-weight: 900; font-stretch: 62%; line-height: .9; text-transform: uppercase; color: var(--accent); animation: rise .7s var(--ease) both; }
 .loader i { font-style: normal; font-weight: 700; font-size: 1.3rem; animation: rise .7s .15s var(--ease) both; }
 .loader span { position: absolute; }
 .l-tl { top: 1.5rem; left: var(--gap); }
@@ -84,6 +84,11 @@ section { padding-block: clamp(4.5rem, 9vw, 8rem); }
 .js .ready .avatar { opacity: 1; transform: translateY(var(--shift, 0)); transition: opacity .6s .35s; animation: pop 1s .35s var(--ease) backwards; }
 .js .ready .hero-left, .js .ready .hero-right { opacity: 1; transition: opacity .7s .8s; }
 @keyframes pop { from { transform: translateY(14%); } }
+
+[data-theme=light] .avatar { filter: drop-shadow(0 0 1px #0006); }
+[data-theme=light] .docs .report, [data-theme=light] .docs .window { box-shadow: 0 .6rem 1.8rem #0000002e; }
+[data-theme=light] .card { box-shadow: 0 .4rem 1.6rem #0000000f; }
+[data-theme=light] .logo { border: 1px solid var(--line); }
 
 /* Bandeaux */
 .stack { padding-block: 4rem 5rem; border-bottom: 1px solid var(--line); overflow: hidden; }
