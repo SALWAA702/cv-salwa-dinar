@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salwa Dinar, élève ingénieure en génie industriel</title>
+<meta name="description" content="Salwa Dinar, élève ingénieure en génie industriel, option Business &amp; Data Management. Recherche un PFE de 4 mois en production et amélioration continue, de février à mai 2027.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script>
+document.documentElement.classList.add('js');
+try { document.documentElement.dataset.theme = localStorage.theme || 'dark'; } catch {}
+</script>
+</head>
+<body>
+<div class="loader" id="loader" aria-hidden="true">
+  <span class="l-tl">Portfolio 2027</span><span class="l-tr">Casablanca</span>
+  <p><b>Salwa</b><i>Dinar</i></p>
+  <span class="l-count" id="count">0</span>
+</div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<a class="skip" href="#apropos" data-en="Skip to content">Aller au contenu</a>
+
+<header class="nav">
+  <a class="brand" href="#accueil"><b>Salwa</b> Dinar</a>
+  <nav id="menu" aria-label="Navigation">
+    <a href="#apropos" data-en="About">À propos</a>
+    <a href="#competences" data-en="Skills">Compétences</a>
+    <a href="#projets" data-en="Projects">Projets</a>
+    <a href="#parcours" data-en="Experience">Parcours</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="tools-bar">
+    <button id="lang" type="button" aria-label="Switch to English">EN</button>
+    <button id="theme" type="button" aria-label="Changer de thème">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg>
+    </button>
+    <a class="cv" href="assets/CV_Salwa_Dinar.pdf" download data-en="Download CV">Télécharger le CV</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="accueil">
+  <h1><span class="giant" id="giant" aria-hidden="true"><i>S</i><i>a</i><i>l</i><i>w</i><i>a</i></span><span class="sr">Salwa Dinar</span></h1>
+  <img class="avatar" id="avatar" src="assets/avatar.webp" width="1033" height="1627" alt="Avatar 3D de Salwa Dinar, bras croisés, souriante">
+  <div class="hero-left">
+    <p class="role" data-en="Industrial engineering student">Élève ingénieure en génie industriel</p>
+    <p class="pitch" data-en="I improve production lines, starting from their data.">J’améliore les lignes de production en partant de leurs données.</p>
+    <a class="btn" href="#projets" data-en="View projects">Voir les projets</a>
+  </div>
+  <ul class="hero-right">
+    <li data-en="Production and continuous improvement">Production et amélioration continue</li>
+    <li data-en="Data analysis and Power BI">Analyse de données et Power BI</li>
+    <li data-en="Process digitalisation">Digitalisation des processus</li>
+    <li class="open" data-en="Available from February 2027">Disponible dès février 2027</li>
+  </ul>
+</section>
+
+<section class="stack" id="competences" aria-labelledby="t-skills">
+  <h2 class="small wrap" id="t-skills" data-en="Skills">Compétences</h2>
+  <div class="marquee big"><ul><li>Lean</li><li>Power BI</li><li>Six Sigma</li><li>Python</li><li>SMED</li><li>SQL</li></ul></div>
+  <div class="marquee pills"><ul><li>DMAIC</li><li>5S</li><li>Kaizen</li><li>VSM</li><li>AMDEC</li><li>Ishikawa</li><li>Power Query</li><li>DAX</li><li>Pandas</li><li>KNIME</li><li>Minitab</li><li>RStudio</li><li>MS Project</li><li>GMAO OptiMaint</li><li>Odoo ERP</li><li>CATIA</li><li>Excel</li></ul></div>
+</section>
+
+<section class="about wrap" id="apropos">
+  <h2 class="split" data-en="Between the shop floor and the dashboard">Entre l’atelier et le tableau de bord</h2>
+  <div class="bento">
+    <div class="tile who">
+      <h3 data-en="Who I am">Qui je suis</h3>
+      <p data-en="I am studying industrial engineering, with a major in Business &amp; Data Management, at the École Supérieure des Industries du Textile et de l’Habillement in Casablanca. I care about production and continuous improvement, and about what data analysis can bring to them.">Je prépare le diplôme d’ingénieur en génie industriel, option Business &amp; Data Management, à l’École Supérieure des Industries du Textile et de l’Habillement de Casablanca. Je m’intéresse à la production, à l’amélioration continue et à ce que l’analyse de données peut leur apporter.</p>
+      <a class="btn" href="#contact" data-en="Let’s work together">Travaillons ensemble</a>
+    </div>
+    <div class="tile num">
+      <h3 data-en="Changeover time at Lesieur Cristal">Temps de changement chez Lesieur Cristal</h3>
+      <p class="figure">−<span data-count="30">30</span> %</p>
+    </div>
+    <div class="tile clock">
+      <h3 data-en="Casablanca time">Heure de Casablanca</h3>
+      <p class="figure" id="clock">--:--:--</p>
+    </div>
+    <div class="tile pfe">
+      <h3 data-en="Final-year internship wanted, 4 months in 2027">PFE recherché, 4 mois en 2027</h3>
+      <ol class="months" id="months"><li data-en="Feb">Fév.</li><li data-en="Mar">Mars</li><li data-en="Apr">Avril</li><li data-en="May">Mai</li></ol>
+    </div>
+  </div>
+</section>
+
+<section class="statement wrap">
+  <p id="statement" data-en="I look for where a line *loses time,* I *measure* it, then I help the team *win it back.*">Je cherche où une ligne *perd du temps,* je le *mesure,* puis j’aide l’équipe à *le regagner.*</p>
+</section>
+
+<section class="projects wrap" id="projets">
+  <header><h2 class="split" data-en="Selected projects">Projets choisis</h2><p data-en="3 projects">3 projets</p></header>
+
+  <article class="card">
+    <div>
+      <p class="kind" data-en="PFA internship, Lesieur Cristal, 2026">Stage PFA, Lesieur Cristal, 2026</p>
+      <h3 data-en="Faster format changeovers">Changer de format plus vite</h3>
+      <p data-en="SMED applied to the 1L Combi packaging line, following the DMAIC approach. Downtime analysed in Minitab, 5S audit, KPI in Power BI and new work standards.">Méthode SMED sur la ligne de conditionnement 1L Combi, selon la démarche DMAIC. Analyse des arrêts sous Minitab, audit 5S, KPI sous Power BI et nouveaux standards de travail.</p>
+      <ul class="tags"><li>SMED</li><li>DMAIC</li><li>5S</li><li>Minitab</li><li>Power BI</li></ul>
+    </div>
+    <div class="window"><div class="dots"><i></i><i></i><i></i><span data-en="Changeover time, to scale">Temps de changement, à l’échelle</span></div>
+      <div class="screen bars"><p data-en="Before">Avant</p><i class="b1"></i><p data-en="After">Après</p><i class="b2"></i><strong data-en="30% less time">30 % de temps en moins</strong></div>
+    </div>
+  </article>
+
+  <article class="card">
+    <div>
+      <p class="kind" data-en="Academic project">Projet académique</p>
+      <h3 data-en="A maintenance app built with Glide">Une GMAO créée avec Glide</h3>
+      <p data-en="An app to track equipment and maintenance work, organised in 3 interfaces, for both preventive and corrective operations.">Une application pour suivre les équipements et les interventions, organisée en 3 interfaces, pour le préventif comme pour le correctif.</p>
+      <ul class="tags"><li>Glide</li><li data-en="CMMS">GMAO</li><li data-en="Data structuring">Structuration de données</li></ul>
+    </div>
+    <div class="window"><div class="dots"><i></i><i></i><i></i><span data-en="Concept diagram">Schéma de principe</span></div>
+      <div class="screen"><svg viewBox="0 0 360 210" aria-hidden="true"><path class="s-line" d="M70 130v34h220v-34M180 130v50"/><g class="s-box"><rect x="30" y="14" width="80" height="120" rx="12"/><rect x="140" y="14" width="80" height="120" rx="12"/><rect x="250" y="14" width="80" height="120" rx="12"/></g><path class="s-text" d="M44 38h52M44 56h34M44 84h52M44 102h40M154 38h52M154 56h30M264 38h52M264 56h40"/><path class="s-hot" d="M154 114V90M172 114V76M190 114V98M206 114V84M266 98l14 14 32-32"/><rect class="s-base" x="120" y="172" width="120" height="28" rx="14"/></svg></div>
+    </div>
+  </article>
+
+  <article class="card">
+    <div>
+      <p class="kind" data-en="Academic project">Projet académique</p>
+      <h3 data-en="An industrial performance dashboard">Un dashboard de performance industrielle</h3>
+      <p data-en="A Power BI dashboard with KPI and Pareto analyses by machine, line, reason and period. Data prepared with Power Query.">Un tableau de bord Power BI avec des KPI et des analyses Pareto par machine, ligne, motif et période. Données préparées avec Power Query.</p>
+      <ul class="tags"><li>Power BI</li><li>Power Query</li><li>KPI</li><li>Pareto</li></ul>
+    </div>
+    <div class="window"><div class="dots"><i></i><i></i><i></i><span data-en="Concept diagram">Schéma de principe</span></div>
+      <div class="screen"><svg viewBox="0 0 360 210" aria-hidden="true"><g class="s-col"><rect class="top" x="30" y="50" width="44" height="145"/><rect class="top" x="84" y="94" width="44" height="101"/><rect x="138" y="138" width="44" height="57"/><rect x="192" y="160" width="44" height="35"/><rect x="246" y="174" width="44" height="21"/><rect x="300" y="184" width="44" height="11"/></g><path class="s-curve" d="M52 50L106 34L160 24L214 18L268 14L322 12"/></svg></div>
+    </div>
+  </article>
+</section>
+
+<section class="offer wrap">
+  <h2 class="split" data-en="What I can bring to your team">Ce que j’apporte à votre équipe</h2>
+  <ul>
+    <li><h3 data-en="Production and Lean">Production et Lean</h3><p data-en="SMED, 5S, VSM, AMDEC and root cause analysis to cut downtime and standardise work.">SMED, 5S, VSM, AMDEC et recherche de causes racines, pour réduire les arrêts et standardiser le travail.</p></li>
+    <li><h3 data-en="Data and Business Intelligence">Data et Business Intelligence</h3><p data-en="Power BI, SQL, Python and Minitab to turn workshop data into useful indicators.">Power BI, SQL, Python et Minitab, pour transformer les données de l’atelier en indicateurs utiles.</p></li>
+    <li><h3 data-en="Maintenance and digitalisation">Maintenance et digitalisation</h3><p data-en="CMMS, Odoo and no-code apps to track equipment and work orders.">GMAO, Odoo et applications no-code, pour suivre les équipements et les interventions.</p></li>
+  </ul>
+</section>
+
+<section class="method" id="methode">
+  <div class="pin wrap">
+    <h2 data-en="DMAIC, step by step">La démarche DMAIC, pas à pas</h2>
+    <ol id="steps">
+      <li class="on"><b>1</b><div><h3 data-en="Define">Définir</h3><p data-en="State the problem, the scope and the goal, with a SIPOC.">Poser le problème, le périmètre et l’objectif, avec un SIPOC.</p></div></li>
+      <li><b>2</b><div><h3 data-en="Measure">Mesurer</h3><p data-en="Collect data on the shop floor and set the starting point.">Relever les données sur le terrain et fixer le point de départ.</p></div></li>
+      <li><b>3</b><div><h3 data-en="Analyse">Analyser</h3><p data-en="Find the root causes with Pareto, Ishikawa and the 5 Whys.">Trouver les causes racines avec Pareto, Ishikawa et les 5 pourquoi.</p></div></li>
+      <li><b>4</b><div><h3 data-en="Improve">Améliorer</h3><p data-en="Test and roll out solutions with the team: SMED, 5S, Kaizen.">Tester et déployer les solutions avec l’équipe : SMED, 5S, Kaizen.</p></div></li>
+      <li><b>5</b><div><h3 data-en="Control">Contrôler</h3><p data-en="Keep the gains with standards and a KPI dashboard.">Garder les gains grâce aux standards et au suivi des KPI.</p></div></li>
+    </ol>
+    <div class="ticks" id="ticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+</section>
+
+<section class="path wrap" id="parcours">
+  <h2 class="split" data-en="Experience and education">Expérience et formation</h2>
+  <ol class="timeline" id="timeline">
+    <li><span data-en="Jul–Aug 2026">Juil.–août 2026</span><div><h3 data-en="PFA internship, Lesieur Cristal">Stage PFA, Lesieur Cristal</h3><p data-en="Production and continuous improvement, Aïn Harrouda site. Changeover time cut by 30%.">Production et amélioration continue, site d’Aïn Harrouda. Temps de changement réduit de 30 %.</p></div></li>
+    <li><span>2025–2026</span><div><h3 data-en="Student clubs">Vie associative</h3><p data-en="Project manager at Enactus and communications lead at Minerva.">Project manager chez Enactus et responsable communication de Minerva.</p></div></li>
+    <li><span data-en="July 2025">Juillet 2025</span><div><h3 data-en="Observation internship, OCP Group">Stage d’observation, Groupe OCP</h3><p data-en="Industrial maintenance in Khouribga: workshop organisation, SAP, ISO standards, oil and vibration analysis data.">Maintenance industrielle à Khouribga : organisation de l’atelier, SAP, normes ISO, données d’analyse d’huile et de vibration.</p></div></li>
+    <li><span data-en="Since 2024">Depuis 2024</span><div><h3 data-en="Engineering degree, industrial engineering">Cycle ingénieur en génie industriel</h3><p>École Supérieure des Industries du Textile et de l’Habillement, Casablanca</p></div></li>
+    <li><span>2022–2024</span><div><h3 data-en="Preparatory classes, physics and engineering">Classes préparatoires, PSI</h3><p>CPGE Ibn Ghazi, Rabat</p></div></li>
+    <li><span>2021–2022</span><div><h3 data-en="Science baccalaureate">Baccalauréat sciences physiques</h3><p>Lycée Kadiri, Béni Mellal</p></div></li>
+  </ol>
+  <div class="extra">
+    <div><h3>Certifications</h3><p>Six Sigma Green Belt, Microsoft PL-300 (Power BI Data Analyst), Data Manipulation with Pandas, Supervised &amp; Unsupervised Learning, <span data-en="Transactional Analysis and Negotiation, Prototyping">Analyse transactionnelle et négociation, Prototypage</span></p></div>
+    <div><h3 data-en="Languages">Langues</h3><p data-en="Arabic, French, English, Spanish">Arabe, français, anglais, espagnol</p></div>
+  </div>
+</section>
+
+<section class="contact wrap" id="contact">
+  <div>
+    <h2 class="split" data-en="Let’s talk.">Parlons-en.</h2>
+    <p data-en="I am looking for a 4-month final-year internship, from February to May 2027.">Je cherche un PFE de 4 mois, de février à mai 2027.</p>
+    <dl><div><dt data-en="Location">Lieu</dt><dd data-en="Casablanca, Morocco">Casablanca, Maroc</dd></div><div><dt data-en="Status">Statut</dt><dd class="live" data-en="Looking for an internship">En recherche de PFE</dd></div></dl>
+  </div>
+  <div>
+    <button class="mail" id="copy" type="button"><span>dinarsalwa.20@gmail.com</span><small id="copied" role="status" data-en="Click to copy">Cliquer pour copier</small></button>
+    <form id="form" novalidate>
+      <label><span data-en="Name">Nom</span><input name="name" autocomplete="name" maxlength="80" required></label>
+      <label><span>E-mail</span><input name="email" type="email" autocomplete="email" maxlength="120" required></label>
+      <label><span>Message</span><textarea name="message" rows="4" maxlength="4000" required></textarea></label>
+      <label class="trap" aria-hidden="true">Site<input name="website" tabindex="-1" autocomplete="off"></label>
+      <button class="btn" type="submit" data-en="Send message">Envoyer le message</button>
+      <p id="status" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="wrap"><b>Salwa Dinar</b><a href="mailto:dinarsalwa.20@gmail.com">dinarsalwa.20@gmail.com</a><span>2026</span></footer>
+<a class="top" id="top" href="#accueil" aria-label="Retour en haut"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+<script src="script.js"></script>
+</body>
+</html>
